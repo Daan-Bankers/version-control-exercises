@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-dit is nog een extra file met extra lijnen
-=======
 ik moet wat typen en leren 
 dit is nog extra
 dit is ook nog extra
->>>>>>> 64786fdc901eb3412574143813229c7e75641ff7
